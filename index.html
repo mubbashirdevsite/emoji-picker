@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emoji Picker</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<main class="container">
+
+    <header>
+        <h1>😄 Emoji Picker</h1>
+        <input type="text" id="search" placeholder="Search emojis...">
+    </header>
+
+    <!-- Filters -->
+    <div class="filters">
+        <button data-cat="all" class="active">All</button>
+        <button data-cat="smileys">😀 Smileys</button>
+        <button data-cat="animals">🐶 Animals</button>
+        <button data-cat="food">🍕 Food</button>
+        <button data-cat="activities">⚽ Activities</button>
+        <button data-cat="travel">🚗 Travel</button>
+        <button data-cat="symbols">❤️ Symbols</button>
+        <button data-cat="objects">🎉 Objects</button>
+    </div>
+
+    <!-- Actions -->
+    <div class="actions">
+        <button id="copyFav">Copy Favorites</button>
+        <button id="clearRecent">Clear Recent</button>
+    </div>
+
+    <!-- Favorites -->
+    <section>
+        <h2>⭐ Favorites</h2>
+        <div id="favorites" class="grid"></div>
+    </section>
+
+    <!-- Recent -->
+    <section>
+        <h2>🕒 Recently Used</h2>
+        <div id="recent" class="grid"></div>
+    </section>
+
+    <!-- Emoji Grid -->
+    <section id="emojiGrid" class="grid"></section>
+
+</main>
+
+<div id="toast"></div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
